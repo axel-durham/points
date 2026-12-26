@@ -1,13 +1,13 @@
 {
-  "refreshedAt": "2026-12-25T08:03:34.616Z",
-  "rowCount": 21534,
-  "outboundRows": 10688,
-  "returnRows": 10846,
-  "addedSinceLastRun": 713,
-  "removedSinceLastRun": 457,
+  "refreshedAt": "2026-12-26T07:47:59.261Z",
+  "rowCount": 21712,
+  "outboundRows": 10807,
+  "returnRows": 10905,
+  "addedSinceLastRun": 584,
+  "removedSinceLastRun": 406,
   "rateLimitRemaining": 884,
   "origin": "SFO",
   "source": "united",
-  "windowStart": "2026-12-25",
-  "windowEnd": "2027-06-23"
+  "windowStart": "2026-12-26",
+  "windowEnd": "2027-06-24"
 }
